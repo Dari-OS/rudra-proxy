@@ -61,17 +61,17 @@ The catalog below is dynamically monitored by our CI/CD healthcheck worker, send
 <!-- MODEL_TABLE_START -->
 | Model Identifier | Provider | Protocol | Reasoning | Context Window | Status | Latency | Speed |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `big-pickle` | big-pickle | `chat_completions` | none | 200k | error (429 free limit, resets in 4249s) | - | - |
-| `deepseek-v4.1-flash-free` | deepseek-flash-free | `chat_completions` | effort (3) | 200k | error (429 free limit, resets in 4238s) | - | - |
-| `flint-v1.1-free` | flint-free | `chat_completions` | none | 262k | error (429 free limit, resets in 3941s) | - | - |
-| `hy4-flash-free` | hy-flash-free | `chat_completions` | effort (2) | 1048k | error (429 free limit, resets in 3740s) | - | - |
-| `iceman-free` | opencode | `chat_completions` | none | 262k | error (429 free limit, resets in 4178s) | - | - |
-| `jev-1.13-free` | jev | `systemone` | none | 131k | online | 191 ms | 104.7 tok/s |
-| `mimo-v2.6-flash-free` | mimo-flash-free | `chat_completions` | none | 200k | error (429 free limit, resets in 4384s) | - | - |
-| `muse-ember-1.1-free` | muse-ember-free | `responses` | effort (6) | 1048k | error (429 free limit, resets in 4022s) | - | - |
-| `nemotron-3.5-lightning-free` | nemotron-lightning-free | `chat_completions` | none | 262k | error (429 free limit, resets in 4317s) | - | - |
-| `nemotron-3.5-super-vl-free` | nemotron-super-free | `chat_completions` | effort (6) | 1048k | error (429 free limit, resets in 4213s) | - | - |
-| `subq-savant-1.4-free` | subq-savant | `chat_completions` | effort (3) | 4194k | error (429 free limit, resets in 3979s) | - | - |
+| `big-pickle` | big-pickle | `chat_completions` | none | 200k | error (429 free limit, resets in 4016s) | - | - |
+| `deepseek-v4.1-flash-free` | deepseek-flash-free | `chat_completions` | effort (3) | 200k | error (429 free limit, resets in 3862s) | - | - |
+| `flint-v1.1-free` | flint-free | `chat_completions` | none | 262k | error (429 free limit, resets in 4049s) | - | - |
+| `hy4-flash-free` | hy-flash-free | `chat_completions` | effort (2) | 1048k | error (429 free limit, resets in 3792s) | - | - |
+| `iceman-free` | opencode | `chat_completions` | none | 262k | error (429 free limit, resets in 4008s) | - | - |
+| `jev-1.13-free` | jev | `systemone` | none | 131k | online | 182 ms | 109.9 tok/s |
+| `mimo-v2.6-flash-free` | mimo-flash-free | `chat_completions` | none | 200k | error (429 free limit, resets in 3983s) | - | - |
+| `muse-ember-1.1-free` | muse-ember-free | `responses` | effort (6) | 1048k | error (429 free limit, resets in 4306s) | - | - |
+| `nemotron-3.5-lightning-free` | nemotron-lightning-free | `chat_completions` | none | 262k | error (429 free limit, resets in 3812s) | - | - |
+| `nemotron-3.5-super-vl-free` | nemotron-super-free | `chat_completions` | effort (6) | 1048k | error (429 free limit, resets in 4319s) | - | - |
+| `subq-savant-1.4-free` | subq-savant | `chat_completions` | effort (3) | 4194k | error (429 free limit, resets in 4018s) | - | - |
 <!-- MODEL_TABLE_END -->
 
 ---
