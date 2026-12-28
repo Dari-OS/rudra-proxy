@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:38:44.482092075Z",
+  "updated_at": "2026-12-28T04:00:23.678859114Z",
   "status": "operational",
   "gateway": "https://opencode.ai/zen/v1/models",
   "models_count": 10,
@@ -12,7 +12,7 @@
       "reasoning": "none",
       "context_limit": 200000,
       "output_limit": 32000,
-      "status": "error (429 free limit, resets in 3869s)",
+      "status": "error (429 free limit, resets in 3981s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -24,7 +24,7 @@
       "reasoning": "effort (3)",
       "context_limit": 200000,
       "output_limit": 32000,
-      "status": "error (429 free limit, resets in 4083s)",
+      "status": "error (429 free limit, resets in 4176s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -36,7 +36,7 @@
       "reasoning": "none",
       "context_limit": 262144,
       "output_limit": 262144,
-      "status": "error (429 free limit, resets in 3630s)",
+      "status": "error (429 free limit, resets in 4418s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -48,7 +48,7 @@
       "reasoning": "effort (2)",
       "context_limit": 1048576,
       "output_limit": 65536,
-      "status": "error (429 free limit, resets in 3977s)",
+      "status": "error (429 free limit, resets in 3658s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -60,7 +60,7 @@
       "reasoning": "none",
       "context_limit": 262144,
       "output_limit": 131072,
-      "status": "error (429 free limit, resets in 3687s)",
+      "status": "error (429 free limit, resets in 4385s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -73,8 +73,8 @@
       "context_limit": 131072,
       "output_limit": 16384,
       "status": "online",
-      "latency_ms": 278,
-      "tokens_per_sec": 71.9
+      "latency_ms": 148,
+      "tokens_per_sec": 135.1
     },
     {
       "id": "mimo-v2.6-flash-free",
@@ -84,7 +84,7 @@
       "reasoning": "none",
       "context_limit": 200000,
       "output_limit": 32000,
-      "status": "error (429 free limit, resets in 4466s)",
+      "status": "error (429 free limit, resets in 4353s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -96,7 +96,7 @@
       "reasoning": "effort (6)",
       "context_limit": 1048576,
       "output_limit": 270000,
-      "status": "error (429 free limit, resets in 4062s)",
+      "status": "error (429 free limit, resets in 3848s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -108,7 +108,7 @@
       "reasoning": "none",
       "context_limit": 262144,
       "output_limit": 262144,
-      "status": "error (429 free limit, resets in 3793s)",
+      "status": "error (429 free limit, resets in 4005s)",
       "latency_ms": null,
       "tokens_per_sec": null
     },
@@ -120,7 +120,7 @@
       "reasoning": "effort (6)",
       "context_limit": 1048576,
       "output_limit": 131072,
-      "status": "error (429 free limit, resets in 3940s)",
+      "status": "error (429 free limit, resets in 4381s)",
       "latency_ms": null,
       "tokens_per_sec": null
     }
